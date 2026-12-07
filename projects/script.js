@@ -55,9 +55,24 @@ function showProjects(projects) {
         <div class="desc">
           <p>${project.desc}</p>
           <div class="btns">
-            <a href="${project.links.view}" class="btn" target="_blank"><i class="fa fa-eye"></i> View</a>
-            <a href="${project.links.code}" class="btn" target="_blank">Code <i class="fa fa-code"></i></a>
-          </div>
+
+  <a href="${project.github}"
+     class="btn"
+     target="_blank"
+     rel="noopener noreferrer">
+    <i class="fab fa-github"></i> GitHub
+  </a>
+
+  ${project.demo ? `
+    <a href="${project.demo}"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fas fa-external-link-alt"></i> Live Demo
+    </a>
+  ` : ""}
+
+</div>
         </div>
       </div>
     </div>

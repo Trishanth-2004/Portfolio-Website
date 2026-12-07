@@ -76,7 +76,12 @@ $(document).ready(function () {
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-  strings: ["full stack development"],
+  strings: [
+    "Backend Developer",
+    "Node.js Developer",
+    "Java Developer",
+    "Spring Boot Developer"
+  ],
   loop: true,
   typeSpeed: 50,
   backSpeed: 35,
@@ -120,14 +125,28 @@ function showProjects(projects) {
       <img draggable="false" src="/assets/images/projects/${project.image}.png" alt="project" />
       <div class="content">
         <div class="tag">
-        <h4>${project.name}<h4>
+        <h4>${project.name}</h4>
         </div>
         <div class="desc">
           <p>${project.desc}</p>
           <div class="btns">
-  <a href="${project.github}" class="btn" target="_blank">
-    <i class="fab fa-github"></i> GitHub Repository
+
+  <a href="${project.github}"
+     class="btn"
+     target="_blank"
+     rel="noopener noreferrer">
+    <i class="fab fa-github"></i> GitHub
   </a>
+
+  ${project.demo ? `
+    <a href="${project.demo}"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fas fa-external-link-alt"></i> Live Demo
+    </a>
+  ` : ""}
+
 </div>
         </div>
       </div>
@@ -151,6 +170,9 @@ function showProjects(projects) {
 
   /* SCROLL PROJECTS */
   srtop.reveal(".work .box", { interval: 200 });
+  srtop.reveal('.publications .publication-card', {
+    interval: 200
+});
 }
 
 fetchData().then((data) => {
