@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://profound-raindrop-0a9e55.netlify.app/sitemap.xml
