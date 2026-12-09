@@ -1387,3 +1387,48 @@ form .button-area {
 
 /* Publications section ends */
 
+/* Mobile project card button fix */
+
+@media screen and (max-width: 768px) {
+
+  .work .box-container .box {
+    height: 38rem;
+  }
+
+  .work .box-container .box:hover .content,
+  .work .box-container .box:focus-within .content {
+    top: 0;
+    height: 100%;
+    overflow-y: auto;
+  }
+
+  .work .desc {
+    margin: 1.5rem;
+  }
+
+  .work .desc p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    text-transform: none;
+  }
+
+  .work .desc .btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .work .desc .btns .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.2rem 1.5rem;
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: normal;
+  }
+}
